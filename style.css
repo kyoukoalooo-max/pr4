@@ -1,0 +1,647 @@
+.timer {
+    display: flex;
+    justify-self: center;
+  display: grid;
+  grid-template-columns: 12rem 2rem 12rem 2rem 12rem 2rem 15rem;
+  font-size: 10rem;
+  justify-items: center;
+  color: white;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  animation: ten 2s steps(1) infinite;
+  padding-left: 30px;
+}
+@keyframes ten{
+  0%, 100% {
+    text-shadow: 0 0 15px #ff0000, 0 0 10px #ff0000, 0 0 20px hsl(0, 93%, 60%);
+  }
+  50% {
+    text-shadow: 0 0 5px #fce72e, 0 0 20px #29a70a, 0 0 40px #29a70a;
+  }
+}
+body{
+  background: url(images.jpg) ;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.timer__item {
+  position: relative;
+  color: white;
+}
+
+.timer__item::before {
+  content: attr(data-title);
+  display: block;
+  position: absolute;
+  bottom: -0.75rem;
+  left: 50%;
+  color: white;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  color: #ffffff;
+}
+.ost{
+  display: flex;
+  justify-self: center;
+  font-size: 50px;  
+  color: white;
+  padding-top: 550px;
+  padding-right: 10px;
+  
+}
+.do{
+  text-shadow: 0px 5px 5px 10px #000000,
+}
+span{
+  
+}
+.yolka{
+  position:absolute;
+  top: 340px;
+  
+}
+.yol{
+  height: 600px;
+  width: 500px;
+}
+
+
+.lightrope {
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  position: absolute;
+  z-index: 1;
+  margin: -15px 0 0 0;
+  padding: 0;
+  pointer-events: none;
+  width: 100%;
+  bottom: 700px;
+}
+
+.lightrope li {
+  position: relative;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+  -webkit-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+  width: 12px;
+  height: 28px;
+  border-radius: 50%;
+  margin: 20px;
+  display: inline-block;
+  background: #00f7a5;
+  box-shadow: 0px 4.66667px 24px 3px #00f7a5;
+  -webkit-animation-name: flash-1;
+  animation-name: flash-1;
+  -webkit-animation-duration: 2s;
+  animation-duration: 2s;
+}
+
+.lightrope li:nth-child(2n+1) {
+  background: cyan;
+  box-shadow: 0px 4.66667px 24px 3px rgba(0, 255, 255, 0.5);
+  -webkit-animation-name: flash-2;
+  animation-name: flash-2;
+  -webkit-animation-duration: 0.4s;
+  animation-duration: 0.4s;
+}
+
+.lightrope li:nth-child(4n+2) {
+  background: #f70094;
+  box-shadow: 0px 4.66667px 24px 3px #f70094;
+  -webkit-animation-name: flash-3;
+  animation-name: flash-3;
+  -webkit-animation-duration: 1.1s;
+  animation-duration: 1.1s;
+}
+
+.lightrope li:nth-child(odd) {
+  -webkit-animation-duration: 1.8s;
+  animation-duration: 1.8s;
+}
+
+.lightrope li:nth-child(3n+1) {
+  -webkit-animation-duration: 1.4s;
+  animation-duration: 1.4s;
+}
+
+.lightrope li:before {
+  content: "";
+  position: absolute;
+  background: #222;
+  width: 10px;
+  height: 9.33333px;
+  border-radius: 3px;
+  top: -4.66667px;
+  left: 1px;
+}
+
+.lightrope li:after {
+  content: "";
+  top: -14px;
+  left: 9px;
+  position: absolute;
+  width: 52px;
+  height: 18.66667px;
+  border-bottom: solid #222 2px;
+  border-radius: 50%;
+}
+
+.lightrope li:last-child:after {
+  content: none;
+}
+
+.lightrope li:first-child {
+  margin-left: -40px;
+}
+
+@-webkit-keyframes flash-1 {
+  0%, 100% {
+    background: #00f7a5;
+    box-shadow: 0px 4.66667px 24px 3px #00f7a5;
+  }
+  50% {
+    background: rgba(0, 247, 165, 0.4);
+    box-shadow: 0px 4.66667px 24px 3px rgba(0, 247, 165, 0.2);
+  }
+}
+
+@keyframes flash-1 {
+  0%, 100% {
+    background: #00f7a5;
+    box-shadow: 0px 4.66667px 24px 3px #00f7a5;
+  }
+  50% {
+    background: rgba(0, 247, 165, 0.4);
+    box-shadow: 0px 4.66667px 24px 3px rgba(0, 247, 165, 0.2);
+  }
+}
+
+@-webkit-keyframes flash-2 {
+  0%, 100% {
+    background: cyan;
+    box-shadow: 0px 4.66667px 24px 3px cyan;
+  }
+  50% {
+    background: rgba(0, 255, 255, 0.4);
+    box-shadow: 0px 4.66667px 24px 3px rgba(0, 255, 255, 0.2);
+  }
+}
+
+@keyframes flash-2 {
+  0%, 100% {
+    background: cyan;
+    box-shadow: 0px 4.66667px 24px 3px cyan;
+  }
+  50% {
+    background: rgba(0, 255, 255, 0.4);
+    box-shadow: 0px 4.66667px 24px 3px rgba(0, 255, 255, 0.2);
+  }
+}
+
+@-webkit-keyframes flash-3 {
+  0%, 100% {
+    background: #f70094;
+    box-shadow: 0px 4.66667px 24px 3px #f70094;
+  }
+  50% {
+    background: rgba(247, 0, 148, 0.4);
+    box-shadow: 0px 4.66667px 24px 3px rgba(247, 0, 148, 0.2);
+  }
+}
+
+@keyframes flash-3 {
+  0%, 100% {
+    background: #f70094;
+    box-shadow: 0px 4.66667px 24px 3px #f70094;
+  }
+  50% {
+    background: rgba(247, 0, 148, 0.4);
+    box-shadow: 0px 4.66667px 24px 3px rgba(247, 0, 148, 0.2);
+  }
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background-color: #000; /* Изначально черный фон */
+  transition: background-color 0.5s;
+}
+
+/* Лампочка */
+.lightbulb {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 70px;
+  height: 70px;
+  background-color: #555;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+  border: 3px solid #777;
+  transition: all 0.3s;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbulb:hover {
+  transform: scale(1.05);
+}
+
+.lightbulb.on {
+  background-color: #ffcc00;
+  border-color: #ff9900;
+  box-shadow: 0 5px 25px rgba(255, 204, 0, 0.9), 0 0 40px rgba(255, 204, 0, 0.6);
+}
+
+.lightbulb-icon {
+  font-size: 35px;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.lightbulb.on .lightbulb-icon {
+  color: #fff;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.9);
+}
+
+/* Черный оверлей (видимый изначально) */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.98);
+  z-index: 1000;
+  opacity: 1; /* Изначально видимый */
+  pointer-events: none;
+  transition: opacity 0.5s;
+}
+
+.overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Невидимый контейнер для демонстрации */
+.content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.5s;
+  pointer-events: none;
+}
+
+.content.visible {
+  opacity: 1;
+  pointer-events: all;
+}
+.container {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 30vh;
+  padding: 20px;
+  left: 30%;
+  bottom: 50%;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #ffd700;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.instructions {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  text-align: center;
+  max-width: 600px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Кнопка */
+.wish-button {
+  position: absolute;
+  top: 90%; /* Примерно ниже середины экрана */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 18px 40px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  background: linear-gradient(45deg, #ff0000, #ff9900);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(255, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.wish-button:hover {
+  transform: translate(-50%, -50%) scale(1.05);
+  box-shadow: 0 10px 30px rgba(255, 0, 0, 0.6);
+}
+
+.wish-button:active {
+  transform: translate(-50%, -50%) scale(0.98);
+}
+
+/* Плавающие пожелания */
+.wish-text {
+  position: absolute;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffd700;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.7);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+  animation: floatText 12s linear forwards;
+  bottom: 20px; /* Начинаем снизу экрана */
+}
+
+@keyframes floatText {
+  0% {
+      opacity: 0;
+      transform: translateY(0) rotate(0deg);
+  }
+  10% {
+      opacity: 1;
+      transform: translateY(0) rotate(0deg);
+  }
+  100% {
+      opacity: 0;
+      transform: translateY(-100vh) rotate(5deg); /* Поднимаемся на всю высоту экрана */
+  }
+}
+
+/* Снежинки для атмосферы */
+.snowflake {
+  position: absolute;
+  background-color: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Стили для разных цветов текста */
+.wish-text.color1 { color: #ff6b6b; }
+.wish-text.color2 { color: #4ecdc4; }
+.wish-text.color3 { color: #ffe66d; }
+.wish-text.color4 { color: #ff9ff3; }
+.wish-text.color5 { color: #00d2d3; }
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  h1 {
+      font-size: 2rem;
+  }
+  
+  .instructions {
+      font-size: 1rem;
+      margin-bottom: 30px;
+  }
+  
+  .wish-button {
+      padding: 15px 30px;
+      font-size: 1.1rem;
+  }
+  
+  .wish-text {
+      font-size: 1.5rem;
+      animation-duration: 10s; /* Быстрее на мобильных */
+  }
+}
+
+
+.gift-container {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 100;
+}
+
+.gift {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(45deg, #ff0000, #ff6600);
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 20px rgba(255, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.gift:hover {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 8px 25px rgba(255, 0, 0, 0.6);
+}
+
+.gift:active {
+  transform: scale(0.95) rotate(-5deg);
+}
+
+.gift::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 25px;
+  height: 25px;
+  background: linear-gradient(45deg, #ffcc00, #ff9900);
+  border-radius: 50%;
+}
+
+.gift::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 15px;
+  background: linear-gradient(45deg, #ffcc00, #ff9900);
+  border-radius: 5px;
+}
+
+.gift-icon {
+  font-size: 30px;
+  color: white;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+/* Модальное окно с промокодом */
+.promo-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+}
+
+.promo-modal.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.promo-content {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+  border: 2px solid #ff9900;
+  position: relative;
+  transform: scale(0.8);
+  transition: transform 0.4s ease;
+}
+
+.promo-modal.active .promo-content {
+  transform: scale(1);
+}
+
+.promo-content h2 {
+  color: #ffcc00;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.promo-code {
+  background: linear-gradient(45deg, #ff0000, #ff6600);
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+  padding: 20px;
+  border-radius: 10px;
+  letter-spacing: 5px;
+  margin: 25px 0;
+  font-family: monospace;
+  box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.promo-instructions {
+  color: #aaa;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.close-button {
+  background: linear-gradient(45deg, #ff0000, #ff6600);
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.close-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+}
+
+/* Эффект конфетти */
+.confetti {
+  position: fixed;
+  width: 15px;
+  height: 15px;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 999;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .gift {
+      width: 60px;
+      height: 60px;
+  }
+  
+  .gift-icon {
+      font-size: 25px;
+  }
+  
+  .promo-content {
+      padding: 25px;
+  }
+  
+  .promo-code {
+      font-size: 2rem;
+      padding: 15px;
+  }
+  
+  .promo-content h2 {
+      font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .gift-container {
+      top: 15px;
+      left: 15px;
+  }
+  
+  .promo-code {
+      font-size: 1.7rem;
+      letter-spacing: 3px;
+  }
+}
+
+iframe{
+  position: fixed;
+  display: flex;
+  justify-self: end;
+  right: 120px;
+  top: 270px;
+  border-radius: 5%;
+}
